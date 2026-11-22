@@ -1,10 +1,10 @@
-[← 프로필로](../../README.md)
+[← 프로필로](../../README.md) · [포트폴리오](https://portfolio.freescout.co.kr/work/clipdesk)
 
 # 클립데스크 — 숏폼 운영 모니터
 
 숏폼 영상 운영 대행 업무를 한 화면에서 관리하는 사내 운영 도구입니다. 업체별 계약 회차, 업로드 일정, 성과 수치, 보고서를 함께 봅니다.
 
-![클립데스크 홈 — 오늘 할 일](../../assets/clipdesk/home.png)
+![클립데스크 홈 — 오늘 할 일(글자를 흐리게 처리)](../../assets/clipdesk/home-blur.webp)
 
 ## 문제
 
@@ -22,7 +22,7 @@
 - **촬영·업무 관리** — 촬영 일정, 기획안·편집 파일 첨부, 담당자 배정. 업체 계정 정보는 브라우저에서 암호화해 저장합니다.
 - **AI 영상 제작 연동** — 업체 블로그·홈페이지 링크로 영상 초안을 만들고 생성 상태를 확인합니다.
 - **모듈 구조** — 기능 폴더를 넣거나 빼고 빌드하면 메뉴·API·관리 화면에 자동으로 붙고 떨어집니다.
-- **수치 수집 분리** — 공개 수치 수집은 별도 수집 PC가 프록시를 거쳐 하고, 서버는 결과만 받습니다.
+- **수치 수집 분리** — 공개 수치 수집은 별도 수집 PC가 맡고, 서버는 결과만 받습니다.
 
 ## 화면 개편
 
@@ -30,8 +30,8 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../../assets/clipdesk/clients.png" alt="업체 관리"></td>
-<td width="50%"><img src="../../assets/clipdesk/schedule.png" alt="업로드 캘린더"></td>
+<td width="50%"><img src="../../assets/clipdesk/clients-blur.webp" alt="업체 관리(글자를 흐리게 처리)"></td>
+<td width="50%"><img src="../../assets/clipdesk/schedule-blur.webp" alt="업로드 캘린더(글자를 흐리게 처리)"></td>
 </tr>
 <tr>
 <td align="center"><sub>업체 관리</sub></td>
@@ -43,7 +43,7 @@
 
 - 운영 업무 분석과 화면 구조 설계(메뉴 묶음, 홈 구성)
 - 개편 시안 비교와 결정, 완료 기준(화면 폭·최댓값) 정의
-- AI 에이전트 팀 지휘로 개발, 검수, 배포 준비
+- 개발은 AI 코딩 에이전트(Claude Code)에 배정, 검수와 배포 준비는 직접
 
 ## 기술
 
@@ -51,7 +51,7 @@
 |---|---|
 | 화면 | React · TypeScript · Vinext(Next.js 호환) · Tailwind CSS · shadcn/ui |
 | 서버·데이터 | Cloudflare Workers · D1 · R2 |
-| 수집 | Node.js 수집기 · 프록시 검증 공용 모듈 · YouTube Data API |
+| 수집 | Node.js 수집기 · 공용 수집 모듈 · YouTube Data API |
 | 보안 | Web Crypto(AES-GCM, PBKDF2) — 계정 정보 브라우저 암호화 |
 
 ## 성과
@@ -63,6 +63,6 @@
 | **24화면 × 5폭** | 375~1440px에서 깨짐·겹침·넘침 0 측정 |
 | **10 / 10** | 업로드 등록, 일정 드래그·되돌리기 등 주요 클릭 흐름 통과 |
 
-![성과 모니터](../../assets/clipdesk/monitor.png)
+![성과 모니터(글자를 흐리게 처리)](../../assets/clipdesk/monitor-blur.webp)
 
-<sub>코드와 업체 데이터는 비공개입니다. 캡처의 업체명·담당자·콘텐츠 제목은 예시값으로 바꾸고 썸네일은 가렸습니다.</sub>
+<sub>코드와 업체 데이터는 비공개입니다. 사내 화면 캡처는 회사 확인 전까지 화면 구성만 보이게 흐리게 처리했습니다.</sub>
